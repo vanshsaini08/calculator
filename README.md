@@ -19,7 +19,6 @@ This project includes basic arithmetic operations along with a **Splash Screen**
 
 ## 📸 Screenshots
 
-> Add your screenshots in project folder and rename accordingly
 
 - Splash Screen  
   <img width="361" height="729" alt="Screenshot 1" src="https://github.com/user-attachments/assets/a7f730b6-a943-45b3-8165-ccb69e89d7d2" />
